@@ -4,7 +4,7 @@
 
 - Research into neural networks and previous work done on CNNs
 - Crawled internet archive site and downloaded almost 5000 (<30 MBs) video adverts 
-- Defined what funny and exciting advertising videos 
+- Defined what funny and exciting advertising videos were
 - Manually annotated 100 of these videos as exciting (or not) and funny (or not) 
 
 ## Topics for meeting
