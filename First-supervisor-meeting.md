@@ -17,4 +17,18 @@
 - Bootstrapping mentioned in description 
 - Is this going to work 
 
+## Meeting Summary 
+
+- We are going to train on small data and test on big 
+- Active learning; look at which points are the most uncertain from the sigmoid function and sort 
+- Annotate the points with worst probabilities 
+- We will build a model with 50 of the 100 annotated videos using the masters model build last year 
+- Active learning paper introduced (we have multi class classification problem which is different from the paper)
+- Use fixed length interval sampling for key frames 
+
+## Things to do 
+
+- New paper on active learning to read
+- Look at and run source code from masters project (play with parameters)
+- Report on what I learning from paper and what parts of the project I could reproduce myself with the code
 
