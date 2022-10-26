@@ -14,3 +14,17 @@
 - Can not get code to run as Jin has deleted files 
 - Could I feasibly rewrite his code 
 - Can I train a new model just on my 100 annotated videos
+
+## Meeting Summary 
+
+- Looked through code I could not get to run 
+- Looked through Pitts Dataset
+- Introduced to new paper on Active Learning (Burr Settles)
+- Implement uncertainty selector function initially 
+
+## Things to do
+
+- Read new AL paper
+- Download and look into Pitts Dataset
+- Run model with dataset - will work now 
+- Think about how to implement bootstrapping (iterations)
