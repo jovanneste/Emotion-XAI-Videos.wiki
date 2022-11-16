@@ -1,9 +1,7 @@
 19/10/2022
 
-## What has been achieved so far?
-
-- Research into neural networks and previous work done on CNNs
-- Crawled internet archive site and downloaded almost 5000 (<30 MBs) video adverts 
+## What has been done
+ 
 - Defined what funny and exciting advertising videos were
 - Manually annotated 100 of these videos as exciting (or not) and funny (or not) 
 - Research into Active Learning and ALEX algorithm (report on this completed)
