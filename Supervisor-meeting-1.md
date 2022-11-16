@@ -1,6 +1,6 @@
 19/10/2022
 
-## What has been achieved so far?
+## What has been done
 
 - Research into neural networks and previous work done on CNNs
 - Crawled internet archive site and downloaded almost 5000 (<30 MBs) video adverts 
