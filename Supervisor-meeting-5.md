@@ -19,7 +19,15 @@
 
 ## Meeting Summary 
 
+- Went through results 
+- Decided on a 50 second cut-off for videos 
+- Possibility of exploring video to text 
+- Retrieval task to find images that explain why a video is funny/exciting 
+- Explanation methods for images (SHAP v LIME)
+- Generate synthetic videos for annotation
 
 ## Things to do 
 
-
+- Read articles on image explainability methods 
+- Come up with a plan 
+- Decide if we ditch AL
