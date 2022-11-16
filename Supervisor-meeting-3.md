@@ -1,8 +1,7 @@
 02/11/2022
 
-## What has been achieved so far?
-
-- Manually annotated 100 of these videos as exciting (or not) and funny (or not) 
+## What has been done
+ 
 - Research into Active Learning and ALEX algorithm (report on this completed)
 - Read Literature Survey  
 - Ran model with 500 videos form Pitts 
