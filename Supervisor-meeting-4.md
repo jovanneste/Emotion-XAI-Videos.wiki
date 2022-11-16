@@ -1,8 +1,7 @@
 09/11/2022
 
-## What has been achieved so far?
+## What has been done
 
-- Manually annotated 100 of these videos as exciting (or not) and funny (or not) 
 - Used model on annotated data
 - Implemented uncertainty sampling
 
