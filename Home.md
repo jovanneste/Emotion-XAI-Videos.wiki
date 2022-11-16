@@ -5,3 +5,4 @@
 2. [Week 2 - 26/10/2022](https://github.com/jovanneste/emotionClassificationFromVideos/wiki/Second-supervisor-meeting)
 3. [Week 3 - 02/11/2022](https://github.com/jovanneste/emotionClassificationFromVideos/wiki/Third-supervisor-meeting)
 4. [Week 4 - 09/11/2022](https://github.com/jovanneste/emotionClassificationFromVideos/wiki/Fourth-supervisor-meeting)
+5. [Week 5 - 16/11/2022](https://github.com/jovanneste/emotionClassificationFromVideos/wiki/Fifth-supervisor-meeting)
