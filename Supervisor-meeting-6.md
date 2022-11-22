@@ -2,6 +2,8 @@
 
 ## What has been done
 
+- Cut-off the videos over 60second long 
+- Made XL spreadsheet of results
 - Read several explainability papers 
 - Came up with plan 
 - LIME and SHAP research 
