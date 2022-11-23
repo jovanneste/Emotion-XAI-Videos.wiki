@@ -17,5 +17,12 @@
 
 ## Meeting Summary 
 
+- Read through LIME paper 
+- Similar to text classification model (words = frames)
+- Computational challenges with LIME/SHAP
+- Gradient based approaches 
 
 ## Things to do 
+
+- Segment video (quantise) assuming frame independence 
+- Run LIME on the frames (find out weights)
