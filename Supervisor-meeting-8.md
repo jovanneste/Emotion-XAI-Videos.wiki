@@ -11,6 +11,7 @@
 - Should I use coloured frames or black and white 
 - When I split a video into frames and combine these frames something changes as model output is different 
 - Normalise videos (black of green random flashes)
+- Taking ages to run now, use Amazon server
 
 ## Meeting Summary 
 
