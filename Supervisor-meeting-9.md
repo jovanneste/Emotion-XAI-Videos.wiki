@@ -12,6 +12,7 @@
 - When I split a video into frames and combine these frames something changes as model output is different 
 - Normalise videos (black of green random flashes)
 - Taking ages to run now, use Amazon server
+- Status report - think of plan - maybe system which takes model and video (could use AL model too)
 
 ## Meeting Summary 
 
