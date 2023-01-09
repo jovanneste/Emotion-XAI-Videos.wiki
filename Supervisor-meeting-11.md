@@ -12,7 +12,7 @@
 - Normalise videos (black of green random flashes)
 - Taking ages to run now, use Amazon server
 - Cannot connect to stlinux server 
-- Started dissertation - research question?
+- Started dissertation - research question, how much do I explain Jin's project, should I mention AL?
 
 ## Meeting Summary 
 
