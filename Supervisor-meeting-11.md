@@ -1,0 +1,22 @@
+11/01/2023
+
+## What has been done
+
+- Status report finished
+
+## Topics for meeting
+
+- Does not work 
+- Should I use coloured frames or black and white 
+- When I split a video into frames and combine these frames something changes as model output is different 
+- Normalise videos (black of green random flashes)
+- Taking ages to run now, use Amazon server
+- Cannot connect to stlinux server 
+- Started dissertation - research question?
+
+## Meeting Summary 
+
+
+## Things to do 
+
+
