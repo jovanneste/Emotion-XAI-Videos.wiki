@@ -13,6 +13,7 @@
 - Taking ages to run now, use Amazon server
 - Cannot connect to stlinux server 
 - Started dissertation - research question, how much do I explain Jin's project, should I mention AL?
+- Synthetic video dataset 
 
 ## Meeting Summary 
 
