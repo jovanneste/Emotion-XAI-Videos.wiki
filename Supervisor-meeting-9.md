@@ -16,7 +16,10 @@
 
 ## Meeting Summary 
 
-- 
+- Ran through algorithms 
+- Units of frame importance 
+- Use stlinux server
 
 ## Things to do 
 
+- Start dissertation 
