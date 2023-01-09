@@ -10,3 +10,5 @@
 7. [Week 7 - 30/11/2022](https://github.com/jovanneste/emotionClassificationFromVideos/wiki/Supervisor-meeting-7)
 8. Week 8 - No meeting
 9. [Week 9 - 14/12/2022](https://github.com/jovanneste/emotionClassificationFromVideos/wiki/Supervisor-meeting-8)
+10. Week 10 - No meeting
+11. [Week 11 - 11/01/2023](https://github.com/jovanneste/emotionClassificationFromVideos/wiki/Supervisor-meeting-11)
