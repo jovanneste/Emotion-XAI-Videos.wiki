@@ -17,7 +17,11 @@
 
 ## Meeting Summary 
 
+- Discussed current way I am finding key pixels 
+- How I could implement LIME
+- Could I do random blocks of pixels 
 
 ## Things to do 
 
+- Try give LIME model and a prediction 
 
