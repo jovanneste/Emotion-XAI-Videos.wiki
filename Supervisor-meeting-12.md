@@ -14,8 +14,12 @@
 
 ## Meeting Summary 
 
+- Worked through example of entire algorithm 
+- Looked through LIME GitHub 
+- Found what data needs different shapes 
 
+## Things to do
 
-## Things to do 
-
-
+- Abstract interface and make this for videos 
+- Implement neighbourhood function 
+- Fit linear regression on sampled instances 
