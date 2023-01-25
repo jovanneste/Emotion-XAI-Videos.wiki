@@ -13,3 +13,4 @@
 10. Week 10 - No meeting
 11. [Week 11 - 11/01/2023](https://github.com/jovanneste/emotionClassificationFromVideos/wiki/Supervisor-meeting-11)
 12. [Week 12 - 18/01/2023](https://github.com/jovanneste/emotionClassificationFromVideos/wiki/Supervisor-meeting-12)
+13. [Week 13 - 25/01/2023](https://github.com/jovanneste/emotionClassificationFromVideos/wiki/Supervisor-meeting-13)
