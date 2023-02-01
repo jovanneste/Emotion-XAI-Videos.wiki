@@ -13,5 +13,12 @@
 
 ## Meeting Summary 
 
+- Looked through documentation of sklearn 
+- Keras linear regression model
+- Reshape data to batch size frame length 3 28x28
 
 ## Things to do
+
+- Reshape data 
+- Build new regression model 
+- Show most important pixel regions
