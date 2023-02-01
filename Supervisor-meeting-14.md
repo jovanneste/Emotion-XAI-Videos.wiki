@@ -15,7 +15,14 @@
 
 ## Meeting Summary 
 
-
+- Demo paper discussion 
+- Other feature extraction methods 
+- Bootstrap and Flask 
 
 ## Things to do
+
+- Extend algorithm to work with funny videos 
+- Implement CLIP feature extraction 
+- Work on bootstrap with GitHub webpage 
+- Find cherry picked examples to display for paper 
 
