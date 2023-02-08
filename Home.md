@@ -15,3 +15,4 @@
 12. [Week 12 - 18/01/2023](https://github.com/jovanneste/emotionClassificationFromVideos/wiki/Supervisor-meeting-12)
 13. [Week 13 - 25/01/2023](https://github.com/jovanneste/emotionClassificationFromVideos/wiki/Supervisor-meeting-13)
 14. [Week 14 - 01/02/2023](https://github.com/jovanneste/emotionClassificationFromVideos/wiki/Supervisor-meeting-14)
+15. [Week 15 - 08/02/2023](https://github.com/jovanneste/emotionClassificationFromVideos/wiki/Supervisor-meeting-15)
