@@ -14,7 +14,8 @@
 
 ## Meeting Summary 
 
+- Demo paper discussion 
 
 ## Things to do
 
- 
+- Write up demo paper  
